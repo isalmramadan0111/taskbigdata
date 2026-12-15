@@ -31,7 +31,7 @@ async function main() {
     const updatedStudent = await Student.findByIdAndUpdate(
       createdStudent._id,
       { grade: "A+" },
-      { new: true } // يرجّع النسخة الجديدة بعد التعديل
+      { returnDocument: "after" } // يرجّع النسخة الجديدة بعد التعديل
     );
     console.log("Updated:", updatedStudent);
 

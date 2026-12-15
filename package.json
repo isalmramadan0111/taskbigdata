@@ -1,0 +1,25 @@
+﻿{
+  "name": "taskbigdata",
+  "version": "1.0.0",
+  "description": "Simple MongoDB CRUD example using Mongoose",
+  "main": "EslamAhmed.js",
+  "scripts": {
+    "start": "node EslamAhmed.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tttyou510-netizen/taskbigdata.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/tttyou510-netizen/taskbigdata/issues"
+  },
+  "homepage": "https://github.com/tttyou510-netizen/taskbigdata#readme",
+  "dependencies": {
+    "mongoose": "^9.3.3"
+  }
+}
